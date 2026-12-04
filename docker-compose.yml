@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  deepseek-2api:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      - DEEPSEEK_TOKEN=${DEEPSEEK_TOKEN}
+      - DEEPSEEK_TOKEN2=${DEEPSEEK_TOKEN2:-}
+      - DEEPSEEK_TOKEN3=${DEEPSEEK_TOKEN3:-}
+      - DEEPSEEK_TOKEN4=${DEEPSEEK_TOKEN4:-}
+      - DEEPSEEK_TOKEN5=${DEEPSEEK_TOKEN5:-}
+      - API_KEY=${API_KEY:-}
+      - LISTEN=:7860
+    restart: unless-stopped

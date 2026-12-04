@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: deepseek2api
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: DEEPSEEK_TOKEN
+        sync: false
+      - key: API_KEY
+        sync: false
